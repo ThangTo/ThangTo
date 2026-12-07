@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="216" viewBox="0 0 880 216" role="img" aria-label="Tô Minh Thắng — Full-Stack Software Engineer and AI Agent Systems">
+  <defs>
+    <pattern id="grid-light" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#57606A" fill-opacity="0.16" />
+    </pattern>
+    <linearGradient id="accent-line-light" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1A7F37" />
+      <stop offset="55%" stop-color="#0969DA" />
+      <stop offset="100%" stop-color="#0969DA" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="bg-glow-light" x1="0.7" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0969DA" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#1A7F37" stop-opacity="0.04" />
+    </linearGradient>
+    <clipPath id="card-clip-light">
+      <rect x="1" y="1" width="878" height="214" rx="14" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#card-clip-light)">
+    <!-- Base surface -->
+    <rect x="1" y="1" width="878" height="214" rx="14" fill="#FFFFFF" />
+    <!-- Subtle right-side atmospheric wash -->
+    <rect x="460" y="1" width="419" height="214" fill="url(#bg-glow-light)" />
+    <!-- Architectural dot grid -->
+    <rect x="480" y="1" width="399" height="214" fill="url(#grid-light)" />
+    <!-- Top hairline accent -->
+    <rect x="40" y="1" width="320" height="2" fill="url(#accent-line-light)" />
+  </g>
+
+  <!-- Crisp outer border -->
+  <rect x="1" y="1" width="878" height="214" rx="14" fill="none" stroke="#D0D7DE" stroke-width="1.5" />
+
+  <!-- Left column: Identity & Positioning -->
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <!-- Status dot & kicker -->
+    <circle cx="46" cy="40" r="3.5" fill="#1A7F37" />
+    <text x="58" y="44" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.4" fill="#57606A">
+      FULL-STACK ENGINEER  ·  AI AGENT SYSTEMS
+    </text>
+
+    <!-- Main Name + Handle -->
+    <text x="40" y="92" font-size="34" font-weight="700" letter-spacing="-0.6" fill="#1F2328">
+      Tô Minh Thắng<tspan dx="12" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="500" fill="#6E7781">@ThangTo</tspan>
+    </text>
+
+    <!-- Value proposition -->
+    <text x="40" y="123" font-size="14.5" font-weight="400" fill="#57606A">
+      Building full-stack JavaScript/TypeScript web platforms and
+    </text>
+    <text x="40" y="144" font-size="14.5" font-weight="400" fill="#57606A">
+      practical AI agent workflows &amp; developer tooling.
+    </text>
+
+    <!-- Minimalist Monochrome Pills -->
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="500">
+      <rect x="40" y="166" width="168" height="26" rx="6" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1" />
+      <text x="124" y="183" text-anchor="middle" fill="#24292F">JavaScript / TypeScript</text>
+
+      <rect x="218" y="166" width="122" height="26" rx="6" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1" />
+      <text x="279" y="183" text-anchor="middle" fill="#24292F">React · Node.js</text>
+
+      <rect x="350" y="166" width="142" height="26" rx="6" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1" />
+      <text x="421" y="183" text-anchor="middle" fill="#24292F">AI Agents &amp; LLMs</text>
+
+      <rect x="502" y="166" width="108" height="26" rx="6" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1" />
+      <text x="556" y="183" text-anchor="middle" fill="#57606A">HCM City, VN</text>
+    </g>
+  </g>
+
+  <!-- Right column: Minimalist System Architecture Motif -->
+  <g transform="translate(642, 26)">
+    <!-- Subtle container -->
+    <rect x="0" y="0" width="202" height="164" rx="10" fill="#F6F8FA" fill-opacity="0.88" stroke="#D0D7DE" stroke-width="1" />
+
+    <!-- Connector lines -->
+    <line x1="101" y1="46" x2="101" y2="66" stroke="#D0D7DE" stroke-width="1.25" />
+    <line x1="101" y1="96" x2="101" y2="109" stroke="#D0D7DE" stroke-width="1.25" />
+    <line x1="57" y1="109" x2="142" y2="109" stroke="#D0D7DE" stroke-width="1.25" />
+    <line x1="57" y1="109" x2="57" y2="120" stroke="#D0D7DE" stroke-width="1.25" />
+    <line x1="142" y1="109" x2="142" y2="120" stroke="#1A7F37" stroke-opacity="0.55" stroke-width="1.25" />
+
+    <!-- Junction dots -->
+    <circle cx="101" cy="56" r="2" fill="#0969DA" />
+    <circle cx="101" cy="109" r="2" fill="#8C959F" />
+
+    <!-- Node 1: Client -->
+    <rect x="21" y="16" width="160" height="30" rx="6" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1" />
+    <circle cx="35" cy="31" r="3" fill="#0969DA" />
+    <text x="46" y="35" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#24292F">CLIENT · REACT / TS</text>
+
+    <!-- Node 2: API -->
+    <rect x="21" y="66" width="160" height="30" rx="6" fill="#FFFFFF" stroke="#0969DA" stroke-opacity="0.55" stroke-width="1" />
+    <circle cx="35" cy="81" r="3" fill="#0969DA" />
+    <text x="46" y="85" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#1F2328">API · NODE / EXPRESS</text>
+
+    <!-- Node 3a: Data -->
+    <rect x="21" y="120" width="72" height="28" rx="6" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1" />
+    <text x="57" y="138" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="500" fill="#57606A">DATA</text>
+
+    <!-- Node 3b: AI Agent -->
+    <rect x="103" y="120" width="78" height="28" rx="6" fill="#FFFFFF" stroke="#1A7F37" stroke-opacity="0.6" stroke-width="1" />
+    <circle cx="115" cy="134" r="2.5" fill="#1A7F37" />
+    <text x="123" y="138" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#1A7F37">AI AGENT</text>
+  </g>
+</svg>
